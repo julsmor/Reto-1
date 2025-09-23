@@ -1,5 +1,5 @@
 # Reto-1
-Repositorio con los cinco puntos del reto 1 para programacion orientada a objetos de la universidad nacional de Colombia.
+Repositorio con los cinco puntos del reto 1 para programacion orientada a objetos de la universidad nacional de Colombia.\
 01.\
 El programa pide al usuario dos números y luego realiza con ellos las operaciones básicas: suma, resta, multiplicación y división. Para organizar el código, se definieron funciones que reciben los dos números como parámetros y muestran el resultado de cada operación. La función IntroducirNumeros() solicita los valores al usuario y, mediante variables globales, los hace accesibles al resto del programa. Finalmente, se llaman las funciones de operaciones para mostrar los resultados en pantalla.\
 ```python
