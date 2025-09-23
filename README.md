@@ -1,6 +1,6 @@
 # Reto-1
 Repositorio con los cinco puntos del reto 1 para programacion orientada a objetos de la universidad nacional de Colombia.
-01
+01.\
 El programa pide al usuario dos números y luego realiza con ellos las operaciones básicas: suma, resta, multiplicación y división. Para organizar el código, se definieron funciones que reciben los dos números como parámetros y muestran el resultado de cada operación. La función IntroducirNumeros() solicita los valores al usuario y, mediante variables globales, los hace accesibles al resto del programa. Finalmente, se llaman las funciones de operaciones para mostrar los resultados en pantalla.\
 ```python
 def IntroducirNumeros ():
@@ -23,7 +23,7 @@ restar (numeros1, numero2)
 multiplicar (numeros1, numero2)
 dividir (numeros1, numero2)
 ```
-02
+02.\
 Este programa verifica si una frase es un palíndromo, es decir, que se lee igual al derecho y al revés. Para ello, primero la función normalizar() convierte el texto a minúsculas, elimina tildes y espacios para evitar que afecten la comparación. Luego, la función es_palindromo() recorre la frase desde los extremos hacia el centro, comparando los caracteres en posiciones opuestas. Si en algún punto no coinciden, devuelve False; si todas coinciden, devuelve True. De esta forma, se pueden reconocer palíndromos incluso con mayúsculas, tildes o espacios.
 unicodedata.normalize permite quitar los acentos/tildes.\
 
@@ -69,7 +69,7 @@ print(es_palindromo("Dábale arroz a la zorra el abad")) # True
 print(es_palindromo("Python"))              # False
 ```
 
-03
+03.\
 Este programa define la función filtrar_primos() que recibe una lista de números enteros y devuelve únicamente aquellos que son números primos. Para cada número mayor o igual a 2, se verifica si tiene divisores distintos de 1 y de sí mismo, probando desde 2 hasta la raíz cuadrada del número. Si no se encuentra ningún divisor, el número se considera primo y se agrega a la lista de resultados. Finalmente, la función retorna esa lista de primos. En el ejemplo dado, de la lista original solo se imprimen [2, 3, 5, 13, 17, 23].\
 ```python
 ef filtrar_primos(lista):
@@ -91,7 +91,7 @@ numeros = [1, 2, 3, 4, 5, 10, 13, 15, 17, 20, 23]
 print(filtrar_primos(numeros))
 ```
 
-04
+04.\
 Este programa define la función mayor_suma_consecutivos(), que recibe una lista de enteros y retorna la mayor suma posible entre dos elementos consecutivos.
 Primero se valida si la lista tiene al menos dos elementos; si no, se retorna None porque no se pueden formar pares. Se inicializa la variable mayor_suma con la suma de los dos primeros elementos. Luego, con un ciclo for, se recorren los pares consecutivos de la lista (lista[i] + lista[i+1]), comparando cada suma con la mayor registrada. si se encuentra una suma mayor, se actualiza mayor_suma. Finalmente, se devuelve el valor máximo encontrado.\
 ```python
@@ -112,7 +112,7 @@ print(mayor_suma_consecutivos([10, 20, 5, 6]))
 print(mayor_suma_consecutivos([7]))               
 ```
 
-05
+05.\
 Este programa define la función mismos_caracteres(), que recibe una lista de palabras y devuelve únicamente aquellas que están formadas por los mismos caracteres (anagramas).Se usa un diccionario vistos para agrupar las palabras. Para cada palabra, se ordenan sus letras (sorted(palabra)) y se forma una clave, si la clave ya existe en el diccionario, se agrega la palabra al grupo correspondiente. Al final, se recorren los grupos: si un grupo tiene más de una palabra, se añade al resultado. La función retorna una lista con todas las palabras que tienen al menos un "compañero" con los mismos caracteres.\
 ```python
 def mismos_caracteres(lista):
